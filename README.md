@@ -65,9 +65,9 @@ Star and watch this repository to follow along. See our [current projects](https
 
 ParadeDB integrates battle-tested Rust libraries for search and analytics inside Postgres, contributing upstream whenever possible. Our primary dependencies are:
 
-- [pgrx](https://github.com/pgcentralfoundation/pgrx) — bridges Postgres and Rust
-- [Tantivy](https://github.com/quickwit-oss/tantivy) — powers full-text and vector search
-- [Apache DataFusion](https://github.com/apache/datafusion) — handles OLAP processing
+- [pgrx](https://github.com/pgcentralfoundation/pgrx), bridges Postgres and Rust
+- [Tantivy](https://github.com/quickwit-oss/tantivy), powers full-text and vector search
+- [Apache DataFusion](https://github.com/apache/datafusion), handles OLAP processing
 
 For a deeper dive, see our [architecture docs](https://www.paradedb.com/docs/concepts/architecture) or [CMU Database Group talk](https://db.cs.cmu.edu/events/building-blocks-paradedb-philippe-noel/).
 
@@ -100,10 +100,10 @@ ParadeDB integrates with the tools you already use, with more on the way.
 
 ## Community & Support
 
-- [Slack](https://paradedb.com/slack) — ask questions, share what you're building
-- [GitHub Discussions](https://github.com/paradedb/paradedb/discussions) — longer-form Q&A
-- [GitHub Issues](https://github.com/paradedb/paradedb/issues/new/choose) — bug reports and feature requests
-- [Email](mailto:sales@paradedb.com) — enterprise support and commercial licensing
+- [Slack](https://paradedb.com/slack), ask questions, share what you're building
+- [GitHub Discussions](https://github.com/paradedb/paradedb/discussions), longer-form Q&A
+- [GitHub Issues](https://github.com/paradedb/paradedb/issues/new/choose), bug reports and feature requests
+- [Email](mailto:sales@paradedb.com), enterprise support and commercial licensing
 
 ## Contributing
 
