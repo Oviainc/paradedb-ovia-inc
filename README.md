@@ -1,3 +1,56 @@
+![Ovia Inc — ParadeDB logo, from the upstream repository's own assets](docs/logo/paradedb-logo-light-large.svg)
+
+## Ovia Inc — ParadeDB fork
+
+This repository is a fork of [paradedb/paradedb](https://github.com/paradedb/paradedb), held in the Ovia Inc collection for evaluation. Modifications by Ovia Inc: this header (Ovia section, story, and reference note), added December 2026 as part of the daily rotation. Upstream code and content are otherwise unchanged from the fork point, except where a later commit says so. All credit for the project belongs to the upstream authors and contributors; the licence is AGPL-3.0, as recorded in the upstream repository, and that licence governs any build use.
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
+
+ParadeDB sits on the business intelligence and data shelf of that work. Search and retrieval usually arrive as a separate service beside the application database; ParadeDB puts full-text search, vector retrieval, and aggregations inside Postgres itself, in standard SQL, with ACID transactions. For agent and records work, that shape matters: the data an agent retrieves, and the search that finds it, can live in one database instead of two systems to keep in step.
+
+### What this is
+
+ParadeDB upgrades Postgres with a custom index, delivered as the pg_search extension, for fast full-text and vector search with BM25 scoring, filters, facets, aggregations, and joins. It integrates Rust libraries for search and analytics inside Postgres: Tantivy powers full-text and vector search, Apache DataFusion handles OLAP processing, and pgrx bridges Postgres and Rust. The upstream project also ships integrations for common ORMs and frameworks, agent skills, and an MCP integration, all recorded in the upstream body below.
+
+### Story
+
+The upstream repository opened on GitHub in June 2023, built on a simple refusal: a separate search cluster for data that already lives in Postgres. The project grew from that refusal into a Postgres extension that carries search, vector retrieval, and analytics in the database itself. We forked paradedb/paradedb in November 2026 during a collection intake, because the data shelf held database access tooling and retrieval approaches, but no seat for search inside the database. ParadeDB is that seat: the reference shape against which the studio judges whether a records or agent workload needs a separate search service at all.
+
+### What we evaluate
+
+- BM25 full-text quality and hybrid search behaviour against a separate search service baseline.
+- The SQL shape in practice: filters, facets, aggregations, and joins expressed in standard SQL, with transactions intact.
+- Deployment shape: the Docker route, self-hosted deployment options, and the managed cloud, weighed for records work.
+- The agent surface upstream ships: agent skills and the MCP integration, read as context engineering material.
+- Licence discipline: AGPL-3.0 governs the code, so any build use is a deliberate decision, not a default.
+
+## Languages
+
+The upstream project ships no translated README editions in its root, so the French and Spanish editions of the Ovia section follow here. The upstream body below stands in its original English.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout. ParadeDB figure sur l'étagère de l'intelligence d'affaires et des données : une extension Postgres, pg_search, qui apporte la recherche plein texte avec notation BM25, la recherche vectorielle et les agrégations dans Postgres même, en SQL standard, avec les transactions ACID. Nous l'évaluons pour décider si une charge de travail sur les dossiers ou les agents a réellement besoin d'un service de recherche séparé. La licence est AGPL-3.0 et régit tout usage de construction.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo gestionado de principio a fin. ParadeDB está en el estante de inteligencia de negocios y datos: una extensión de Postgres, pg_search, que aporta búsqueda de texto completo con puntuación BM25, búsqueda vectorial y agregaciones dentro del propio Postgres, en SQL estándar, con transacciones ACID. Lo evaluamos para decidir si una carga de trabajo de registros o de agentes necesita realmente un servicio de búsqueda separado. La licencia es AGPL-3.0 y rige todo uso de construcción.
+
+## Modifications and sync
+
+Modifications by Ovia Inc are documentation only: this header at the top of the README. No upstream code was changed in this pass, and no fork code was diverged. Sync status at this pass, verified December 8, 2026 by cross-repository compare: diverged, ahead 1 commit and behind upstream by 198 commits, with the fork point at the November 16, 2026 snapshot. No sync was applied in this pass; a reviewed sync is the recommendation, to be decided deliberately rather than merged blind.
+
+## Related repositories in the collection
+
+- [mcp-toolbox-ovia-inc](https://github.com/Oviainc/mcp-toolbox-ovia-inc), the database access layer for agents
+- [pageindex-ovia-inc](https://github.com/Oviainc/pageindex-ovia-inc), the vectorless retrieval seat
+- [mem0-ovia-inc](https://github.com/Oviainc/mem0-ovia-inc), the agent memory seat
+- [ai-services](https://github.com/Oviainc/ai-services), the flagship studio site and service line
+
+---
+
 <h1 align="center">
   <a href="https://paradedb.com">
     <picture align=center>
